@@ -1,0 +1,9 @@
+EXPORT WITH THIS COMMAND:
+
+pyinstaller --noconfirm --onedir --windowed --icon "C:\Users\itslu\Desktop\Hub\Code\Python\Apps\Magnyfie\Magnyfie\ico\icon1.ico" --clean  --hidden-import numpy._core._exceptions --hidden-import numpy._core._multiarray_umath  "C:\Users\itslu\Desktop\Hub\Code\Python\Apps\Magnyfie\Magnyfie\Magnyfie.py"
+
+This adds
+
+--hidden-import numpy._core._exceptions --hidden-import numpy._core._multiarray_umath
+
+after --clean, to fix an error.
